@@ -1,0 +1,7 @@
+2026-04-07 12:06:27,248 - INFO - Starting training script
+2026-04-07 12:06:27,253 - ERROR - Dataset file not found
+2026-04-07 12:08:13,203 - INFO - Starting training script
+2026-04-07 12:08:13,227 - INFO - Dataset loaded successfully
+2026-04-07 12:08:13,231 - INFO - Data preprocessing completed
+2026-04-07 12:08:13,714 - INFO - KMeans model trained
+2026-04-07 12:08:13,719 - INFO - Model and scaler saved
