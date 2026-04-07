@@ -5,3 +5,5 @@
 2026-04-07 12:08:13,231 - INFO - Data preprocessing completed
 2026-04-07 12:08:13,714 - INFO - KMeans model trained
 2026-04-07 12:08:13,719 - INFO - Model and scaler saved
+2026-04-07 12:13:30,203 - INFO - Prediction made successfully
+2026-04-07 12:13:47,627 - INFO - Prediction made successfully
