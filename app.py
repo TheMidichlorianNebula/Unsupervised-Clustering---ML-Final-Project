@@ -19,7 +19,7 @@ MODEL_PATH = "models/kmeans_model.pkl"
 SCALER_PATH = "models/scaler.pkl"
 
 # Streamlit page setup
-st.set_page_config(page_title="Customer Clustering App", layout="wide")
+st.set_page_config(page_title="Customer Clustering App", layout="centered")
 st.title("Customer Segmentation with K-Means")
 
 try:
